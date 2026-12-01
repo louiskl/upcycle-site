@@ -1,0 +1,84 @@
+# Upcycle – full facts
+
+> Upcycle turns non-smart Bluetooth exercise bikes and spin bikes into smart trainers on iPhone, iPad, Mac and Apple Watch. Free download, Pro is a one-time purchase, no subscription, no account, no ads, no data collected.
+
+Website: https://getupcycle.de/ (German) · https://getupcycle.de/en.html (English)
+Contact: info@klinkewebdesign.com
+Last updated: 2026-12-01
+
+## Short description
+
+Upcycle makes budget exercise and spin bikes smart. The app reads the bike over Bluetooth, shows watts, cadence and Apple Watch heart rate, guides you through workouts and connects the bike to Zwift, MyWhoosh or Rouvy as a smart trainer. Instead of buying a new smart bike for 1,000 to 3,500 euros, you upgrade the bike you already have – hence the name.
+
+## Key facts
+
+- App Store name: "Smart Exercise Bike – Upcycle" (English), "Smart Heimtrainer – Upcycle" (German)
+- Category: Health & Fitness
+- Platforms: iPhone and iPad (iOS / iPadOS 18 or later), Mac with Apple silicon, Apple Watch (watchOS 11 or later)
+- Languages: English, German, French, Spanish, Italian, Dutch, Polish
+- Release: App Store on December 8, 2026; public beta on TestFlight before that (https://testflight.apple.com/join/wsE828md)
+- Developer: Louis Klinke, indie developer from Germany
+- License: open source, GPL-3.0 (https://github.com/louiskl/upcycle-source)
+- Privacy: App Store privacy label "Data Not Collected". No account, no tracking, no own server; health data stays on the device.
+
+## Pricing
+
+- Free forever: unlimited free rides, all live numbers, Apple Watch heart rate, 2 workout programs, ride-app bridge for 10 minutes per app launch, last 5 rides in history.
+- Upcycle Pro: one-time purchase, $9.99 / €9.99. Launch price $4.99 / €4.99 from December 8 to 14, 2026. Unlocks the ride-app bridge without time limit, all programs, random workouts, ERG mode and FTP test, custom workouts and .zwo import, and the complete ride history. Family Sharing included.
+- Free 7-day trial of Pro (a separate free in-app purchase that ends by itself – not a subscription).
+
+## Features
+
+- Live numbers: watts, cadence (rpm), speed, distance, calories, resistance level, heart rate. Large and readable from the saddle.
+- Estimated watts for bikes without a power meter (from resistance level × cadence), calibratable against a real power reading. Shown as "≈ watts".
+- Resistance control by swiping on the iPhone or turning the Digital Crown on Apple Watch.
+- Heart rate from Apple Watch (the Watch app starts and ends with the ride) or from a Bluetooth chest strap; heart-rate zones.
+- Smart-trainer bridge: the iPhone advertises itself as a standard Bluetooth FTMS smart trainer named "Upcycle Bike", so Zwift, MyWhoosh and Rouvy can use the bike (some apps show the iPhone's name instead).
+- Workouts: guided programs, intervals, random workouts, ERG mode, FTP test, custom workout editor, .zwo file import.
+- History with charts, Apple Health integration (Strava and other apps can pick rides up from Apple Health), TCX/FIT export.
+- Live Activity on the Lock Screen and in the Dynamic Island; home and lock screen widgets (stats, last ride).
+- iPad layout with a large ride screen, landscape and portrait; runs on Apple silicon Macs.
+- Units: metric or imperial (miles, mph), automatic by region.
+
+## Supported bikes
+
+Confirmed on real hardware:
+- PitPat / DeerRun spin bikes (watts estimated, cadence, resistance)
+- Schwinn 170 and 270 (cadence, speed, level, distance; confirmed by a tester)
+- Any bike with Bluetooth FTMS (Fitness Machine Service), the standard on many newer bikes
+
+Built in as beta (protocol included, not yet confirmed on a real bike – testers wanted): Apex, BKOOL, Chrono, CycleOps / Saris, Domyos (older models), Echelon, FitShow (incl. Merach, VirtuFit, Toorx), Flywheel / ICG, Horizon GR7, Inspire, Keep, Kettler Ergo C12, Lifespan, MCF, MePanel, Nautilus, NPE CABLE, Pafers, Skandika, Sole, Sportsplus / Carefitness, Sportstech, Technogym, Toorx / iConsole, Ultrasport X-Bike, Volava, XCX, Yesoul (older models), Bluetooth power meters (CPS) and cadence sensors (CSC).
+
+Not supported: bikes without Bluetooth, and bikes that only send data through the manufacturer's cloud.
+
+Full list: https://getupcycle.de/bikes.html
+
+## How to start
+
+1. Close the bike manufacturer's app (most bikes allow only one Bluetooth connection).
+2. Open Upcycle and pedal briefly so the bike wakes up; tap the bike circle and pick the bike. Upcycle remembers it.
+3. Tap START: ride freely, pick a program, or keep Upcycle open and choose "Upcycle Bike" as the smart trainer in Zwift, MyWhoosh or Rouvy.
+
+## FAQ
+
+Does Upcycle need a subscription? No. The app is free; Pro is a one-time purchase.
+Does it work with Zwift? Yes. Upcycle appears in Zwift, MyWhoosh and Rouvy as a smart trainer with power, cadence and heart rate.
+Does my bike measure watts? Most exercise bikes don't. Upcycle then estimates watts and marks them with "≈"; you can calibrate the estimate.
+Do I need an account? No. There is no sign-up and no server.
+Does it work without Apple Watch? Yes. A Bluetooth chest strap works too, or ride without heart rate.
+Is there Android? Not at the moment – Upcycle is for Apple devices.
+My bike isn't listed? Use "Report a problem" in the app (Settings → Help). It sends the bike's Bluetooth data (no health data) so support can be added.
+
+## Pages
+
+- https://getupcycle.de/ – home (German)
+- https://getupcycle.de/en.html – home (English)
+- https://getupcycle.de/bikes.html – bike compatibility list
+- https://getupcycle.de/pitpat-en.html – PitPat guide (English), https://getupcycle.de/pitpat.html (German)
+- https://getupcycle.de/schwinn.html – Schwinn 170/270 guide (English), https://getupcycle.de/schwinn-de.html (German)
+- https://getupcycle.de/merach-en.html – Merach / FitShow guide (English), https://getupcycle.de/merach.html (German)
+- https://getupcycle.de/domyos-fr.html – Domyos guide (French), https://getupcycle.de/domyos.html (German)
+- https://getupcycle.de/press.html – press kit
+- https://getupcycle.de/privacy.html – privacy policy
+
+Trademarks: Zwift, MyWhoosh, Rouvy, PitPat, Schwinn, Domyos, Merach and other names are trademarks of their owners. Upcycle is an independent app and not affiliated with them.

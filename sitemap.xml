@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://getupcycle.de/</loc><lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getupcycle.de/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getupcycle.de/en.html"/>
+  </url>
+  <url><loc>https://getupcycle.de/en.html</loc><lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getupcycle.de/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getupcycle.de/en.html"/>
+  </url>
+  <url><loc>https://getupcycle.de/bikes.html</loc><lastmod>2026-12-01</lastmod>
+  </url>
+  <url><loc>https://getupcycle.de/press.html</loc><lastmod>2026-12-01</lastmod>
+  </url>
+  <url><loc>https://getupcycle.de/privacy.html</loc><lastmod>2026-12-01</lastmod>
+  </url>
+  <url><loc>https://getupcycle.de/pitpat.html</loc><lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getupcycle.de/pitpat.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getupcycle.de/pitpat-en.html"/>
+  </url>
+  <url><loc>https://getupcycle.de/pitpat-en.html</loc><lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getupcycle.de/pitpat.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getupcycle.de/pitpat-en.html"/>
+  </url>
+  <url><loc>https://getupcycle.de/schwinn.html</loc><lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getupcycle.de/schwinn.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getupcycle.de/schwinn-de.html"/>
+  </url>
+  <url><loc>https://getupcycle.de/schwinn-de.html</loc><lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getupcycle.de/schwinn.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getupcycle.de/schwinn-de.html"/>
+  </url>
+  <url><loc>https://getupcycle.de/domyos.html</loc><lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getupcycle.de/domyos.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getupcycle.de/domyos-fr.html"/>
+  </url>
+  <url><loc>https://getupcycle.de/domyos-fr.html</loc><lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getupcycle.de/domyos.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://getupcycle.de/domyos-fr.html"/>
+  </url>
+  <url><loc>https://getupcycle.de/merach.html</loc><lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getupcycle.de/merach.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getupcycle.de/merach-en.html"/>
+  </url>
+  <url><loc>https://getupcycle.de/merach-en.html</loc><lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="de" href="https://getupcycle.de/merach.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getupcycle.de/merach-en.html"/>
+  </url>
+</urlset>

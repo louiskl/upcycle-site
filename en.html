@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Upcycle – Make your exercise bike smart</title>
-<meta name="description" content="Upcycle turns your Bluetooth exercise bike into a smart trainer: live watts, Apple Watch heart rate, workouts and a bridge to Zwift, MyWhoosh and Rouvy. No account, no ads, no subscription.">
+<title>Upcycle: Make your exercise bike smart – iPhone app</title>
+<meta name="description" content="Make your Bluetooth exercise bike smart: live watts, Apple Watch heart rate, workouts and Zwift/MyWhoosh. No account, no ads, no subscription.">
 <meta name="theme-color" content="#050605">
 <link rel="canonical" href="https://getupcycle.de/en.html">
 <link rel="alternate" hreflang="de" href="https://getupcycle.de/">
@@ -17,6 +17,15 @@
 <meta property="og:image" content="https://getupcycle.de/press/upcycle-en-1.jpg">
 <meta property="og:url" content="https://getupcycle.de/en.html">
 <meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "Upcycle", "url": "https://getupcycle.de/en.html", "operatingSystem": "iOS 18, iPadOS 18, macOS (Apple silicon), watchOS 11", "applicationCategory": "HealthApplication", "inLanguage": "en", "description": "Upcycle turns your Bluetooth exercise bike into a smart trainer: live watts, Apple Watch heart rate, workouts and a bridge to Zwift, MyWhoosh and Rouvy. No account, no ads, no subscription.", "image": "https://getupcycle.de/press/upcycle-icon-1024.png", "author": {"@type": "Person", "name": "Louis Klinke"}, "offers": [{"@type": "Offer", "price": "0", "priceCurrency": "EUR", "name": "Upcycle"}, {"@type": "Offer", "price": "9.99", "priceCurrency": "EUR", "name": "Upcycle Pro (one-time purchase)"}], "license": "https://www.gnu.org/licenses/gpl-3.0.html", "sameAs": ["https://github.com/louiskl/upcycle-source"]}</script>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Upcycle">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="de_DE">
+<meta name="apple-mobile-web-app-title" content="Upcycle">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does my bike work?", "acceptedAnswer": {"@type": "Answer", "text": "Confirmed: PitPat/DeerRun, Schwinn 170/270 and bikes with Bluetooth FTMS. About 30 more families (Domyos, Yesoul, Merach, FitShow, Echelon …) are built in as beta. See the full bike list →"}}, {"@type": "Question", "name": "My bike isn't found", "acceptedAnswer": {"@type": "Answer", "text": "Pedal for a moment to wake it up. Close the manufacturer's app – many bikes allow only one connection. In Upcycle, tap the bike light and pick your bike."}}, {"@type": "Question", "name": "Why does it say “≈ watts”?", "acceptedAnswer": {"@type": "Answer", "text": "Most exercise bikes don't measure power. Upcycle estimates it from resistance × cadence and can be calibrated against a real reading."}}, {"@type": "Question", "name": "Riding with Zwift, MyWhoosh or Rouvy", "acceptedAnswer": {"@type": "Answer", "text": "Keep Upcycle open and pick “Upcycle Bike” as your smart trainer in the ride app (some apps show your iPhone's name instead)."}}, {"@type": "Question", "name": "Heart rate from Apple Watch", "acceptedAnswer": {"@type": "Answer", "text": "Wear and unlock your Watch; the Watch app opens by itself. No heart rate? Health app → Profile → Apps → Upcycle → allow all."}}, {"@type": "Question", "name": "Is it a subscription?", "acceptedAnswer": {"@type": "Answer", "text": "No. Upcycle is free, Pro is a one-time $9.99 / €9.99 ($4.99 / €4.99 during launch week). You can try Pro for 7 days first – it ends by itself."}}, {"@type": "Question", "name": "Restore Pro", "acceptedAnswer": {"@type": "Answer", "text": "Tap PRO on the home screen → Restore purchases."}}, {"@type": "Question", "name": "Contact", "acceptedAnswer": {"@type": "Answer", "text": "info@klinkewebdesign.com – or in the app: Settings → Help → Report a problem."}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Upcycle", "url": "https://getupcycle.de/", "inLanguage": ["de", "en"]}</script>
+<link rel="preload" as="image" href="img/en-ride.jpg">
 <link rel="stylesheet" href="home.css">
 </head>
 <body>
@@ -24,12 +33,12 @@
 
 <header class="nav">
   <div class="wrap">
-    <a class="logo" href="#top"><img src="img/icon-64.png" alt="">Upcycle</a>
+    <a class="logo" href="#top"><img src="img/icon-64.png" width="30" height="30" alt="">Upcycle</a>
     <nav aria-label="Main menu">
       <a href="#features">Features</a>
       <a href="#ride-apps">Ride apps</a>
       <a href="#pricing">Pricing</a>
-      <a href="bikes.html">Bikes</a>
+      <a href="bikes.html#en">Bikes</a>
       <a href="#help">Help</a>
       <a href="./" hreflang="de" lang="de" class="lang">DE</a>
     </nav>
@@ -50,7 +59,7 @@
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14"/></svg>
             Try it free
           </a>
-          <a class="btn btn-ghost" href="bikes.html">Does my bike work?</a>
+          <a class="btn btn-ghost" href="bikes.html#en">Does my bike work?</a>
         </div>
         <p class="cta-note">Beta available now on TestFlight · iPhone, iPad, Mac &amp; Apple Watch</p>
         <div class="chips">
@@ -62,8 +71,8 @@
       </div>
       <div class="stage reveal" aria-hidden="true">
         <div class="halo"></div>
-        <div class="phone back"><img src="img/en-start.jpg" alt=""></div>
-        <div class="phone front"><img src="img/en-ride.jpg" alt="Upcycle ride screen showing 179 watts and heart rate 148"></div>
+        <div class="phone back"><img src="img/en-start.jpg" width="640" height="1391" alt=""></div>
+        <div class="phone front"><img src="img/en-ride.jpg" width="640" height="1391" alt="Upcycle ride screen showing 179 watts and heart rate 148"></div>
         <div class="float-card watt"><strong>179 W</strong>live estimate</div>
         <div class="float-card hr"><strong>♥ 148</strong>from your Apple Watch</div>
       </div>
@@ -96,7 +105,7 @@
             <h3>Live numbers, huge</h3>
             <p>Watts, cadence, speed, distance, calories and heart rate at a glance. Bikes without a power meter get estimated watts that you can calibrate against a real reading.</p>
           </div>
-          <div class="mini"><img src="img/en-ride.jpg" alt="" loading="lazy"></div>
+          <div class="mini"><img src="img/en-ride.jpg" width="640" height="1391" alt="" loading="lazy"></div>
         </article>
         <article class="card span-2 reveal">
           <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/></svg></div>
@@ -147,7 +156,7 @@
         </div>
         <div class="wire"></div>
         <div class="node mid">
-          <div class="icon"><img src="img/icon-64.png" alt="" style="width:44px;height:44px;border-radius:13px"></div>
+          <div class="icon"><img src="img/icon-64.png" width="30" height="30" alt="" style="width:44px;height:44px;border-radius:13px"></div>
           <strong>Upcycle</strong><span>translates live</span>
         </div>
         <div class="wire"></div>
@@ -182,18 +191,18 @@
       <h2>Built for the saddle.</h2>
     </div>
     <div class="gallery reveal">
-      <figure><div class="phone"><img src="img/en-start.jpg" alt="Home screen" loading="lazy"></div><figcaption>Bike, Watch, ride app – all connected</figcaption></figure>
-      <figure><div class="phone"><img src="img/en-programs.jpg" alt="Programs" loading="lazy"></div><figcaption>Programs &amp; custom workouts</figcaption></figure>
-      <figure><div class="phone"><img src="img/en-ride.jpg" alt="Ride" loading="lazy"></div><figcaption>Riding with the interval view</figcaption></figure>
-      <figure><div class="phone"><img src="img/en-history.jpg" alt="History" loading="lazy"></div><figcaption>Your ride history</figcaption></figure>
-      <figure><div class="phone"><img src="img/en-detail.jpg" alt="Ride details" loading="lazy"></div><figcaption>Every ride in detail</figcaption></figure>
+      <figure><div class="phone"><img src="img/en-start.jpg" width="640" height="1391" alt="Home screen" loading="lazy"></div><figcaption>Bike, Watch, ride app – all connected</figcaption></figure>
+      <figure><div class="phone"><img src="img/en-programs.jpg" width="640" height="1391" alt="Programs" loading="lazy"></div><figcaption>Programs &amp; custom workouts</figcaption></figure>
+      <figure><div class="phone"><img src="img/en-ride.jpg" width="640" height="1391" alt="Ride" loading="lazy"></div><figcaption>Riding with the interval view</figcaption></figure>
+      <figure><div class="phone"><img src="img/en-history.jpg" width="640" height="1391" alt="History" loading="lazy"></div><figcaption>Your ride history</figcaption></figure>
+      <figure><div class="phone"><img src="img/en-detail.jpg" width="640" height="1391" alt="Ride details" loading="lazy"></div><figcaption>Every ride in detail</figcaption></figure>
     </div>
   </section>
 
   <!-- WATCH -->
   <section>
     <div class="wrap watch-row">
-      <div class="watch reveal"><img src="img/en-watch.jpg" alt="Upcycle on Apple Watch showing heart rate" loading="lazy"></div>
+      <div class="watch reveal"><img src="img/en-watch.jpg" width="300" height="365" alt="Upcycle on Apple Watch showing heart rate" loading="lazy"></div>
       <div class="reveal">
         <p class="eyebrow">Apple Watch</p>
         <h2>Heart rate on your wrist.<br>Resistance on the crown.</h2>
@@ -268,7 +277,7 @@
       </div>
       <div class="faq reveal">
         <details><summary>Does my bike work?</summary>
-          <p>Confirmed: PitPat/DeerRun, Schwinn 170/270 and bikes with Bluetooth FTMS. About 30 more families (Domyos, Yesoul, Merach, FitShow, Echelon …) are built in as beta. <a href="bikes.html">See the full bike list →</a></p></details>
+          <p>Confirmed: PitPat/DeerRun, Schwinn 170/270 and bikes with Bluetooth FTMS. About 30 more families (Domyos, Yesoul, Merach, FitShow, Echelon …) are built in as beta. <a href="bikes.html#en">See the full bike list →</a></p></details>
         <details><summary>My bike isn't found</summary>
           <p>Pedal for a moment to wake it up. Close the manufacturer's app – many bikes allow only one connection. In Upcycle, tap the bike light and pick your bike.</p></details>
         <details><summary>Why does it say “≈ watts”?</summary>
@@ -290,12 +299,12 @@
   <!-- FINAL CTA -->
   <div class="wrap">
     <div class="final reveal">
-      <img src="img/icon-180.png" alt="Upcycle app icon">
+      <img src="img/icon-180.png" width="84" height="84" alt="Upcycle app icon">
       <h2>Get more out of your bike.</h2>
       <p class="sub">Download for free, hop on, ride.</p>
       <div class="cta-row">
         <a class="btn btn-primary" href="https://testflight.apple.com/join/wsE828md">Try it free</a>
-        <a class="btn btn-ghost" href="bikes.html">See the bike list</a>
+        <a class="btn btn-ghost" href="bikes.html#en">See the bike list</a>
       </div>
     </div>
   </div>
@@ -303,9 +312,9 @@
 
 <footer>
   <div class="wrap">
-    <a class="logo" href="#top"><img src="img/icon-64.png" alt="">Upcycle</a>
+    <a class="logo" href="#top"><img src="img/icon-64.png" width="30" height="30" alt="">Upcycle</a>
     <nav aria-label="Footer">
-      <a href="bikes.html">Bikes</a>
+      <a href="bikes.html#en">Bikes</a>
       <a href="press.html">Press</a>
       <a href="privacy.html#en">Privacy</a>
       <a href="imprint.html">Imprint</a>

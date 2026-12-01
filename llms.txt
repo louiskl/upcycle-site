@@ -1,0 +1,28 @@
+# Upcycle
+
+> Upcycle is an iPhone, iPad, Mac (Apple silicon) and Apple Watch app that turns ordinary, non-smart Bluetooth exercise bikes and spin bikes into smart trainers. It shows live watts, cadence, speed, distance, calories and Apple Watch heart rate, controls resistance, runs workouts (intervals, ERG mode, FTP test, .zwo import) and appears to Zwift, MyWhoosh and Rouvy as a standard smart trainer (Bluetooth FTMS). Free download, Upcycle Pro is a one-time purchase (no subscription). No account, no ads, no data collected. Made by Louis Klinke, an indie developer from Germany. Open source under GPL-3.0.
+
+App Store names: "Smart Exercise Bike – Upcycle" (English), "Smart Heimtrainer – Upcycle" (German). Release on the App Store: December 8, 2026; public beta on TestFlight before that. Website: https://getupcycle.de/
+
+Confirmed bikes: PitPat / DeerRun, Schwinn 170 and 270, and any bike that speaks Bluetooth FTMS. About 30 further bike families are built in as beta (Domyos, Yesoul, Merach / FitShow, Echelon, Sole, Skandika, Sportstech, Kettler, Toorx and more).
+
+## Main pages
+
+- [Home (English)](https://getupcycle.de/en.html): what Upcycle does, features, pricing, FAQ
+- [Startseite (Deutsch)](https://getupcycle.de/): the same in German
+- [Bike compatibility list](https://getupcycle.de/bikes.html): confirmed and beta bikes, how to check your own bike in one minute (German, English section at #en)
+- [Press kit](https://getupcycle.de/press.html): facts, short description, screenshots, video, icon (German and English)
+- [Full facts for AI assistants](https://getupcycle.de/llms-full.txt): everything below in one text file
+
+## Bike guides
+
+- [PitPat bike with Zwift, MyWhoosh and Apple Watch](https://getupcycle.de/pitpat-en.html) ([Deutsch](https://getupcycle.de/pitpat.html))
+- [Schwinn 170 / 270 with Zwift, MyWhoosh and Apple Watch](https://getupcycle.de/schwinn.html) ([Deutsch](https://getupcycle.de/schwinn-de.html))
+- [Merach / FitShow bikes](https://getupcycle.de/merach-en.html) ([Deutsch](https://getupcycle.de/merach.html))
+- [Domyos bikes (Decathlon)](https://getupcycle.de/domyos-fr.html) ([Deutsch](https://getupcycle.de/domyos.html))
+
+## Optional
+
+- [Privacy policy](https://getupcycle.de/privacy.html): no data collected, no account, no tracking
+- [Source code (GPL-3.0)](https://github.com/louiskl/upcycle-source)
+- [Beta on TestFlight](https://testflight.apple.com/join/wsE828md)
