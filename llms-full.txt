@@ -78,7 +78,11 @@ My bike isn't listed? Use "Report a problem" in the app (Settings → Help). It 
 - https://getupcycle.de/schwinn.html – Schwinn 170/270 guide (English), https://getupcycle.de/schwinn-de.html (German)
 - https://getupcycle.de/merach-en.html – Merach / FitShow guide (English), https://getupcycle.de/merach.html (German)
 - https://getupcycle.de/domyos-fr.html – Domyos guide (French), https://getupcycle.de/domyos.html (German)
+- https://getupcycle.de/zwift-exercise-bike.html – how to use any Bluetooth exercise bike with Zwift without a smart trainer (English), https://getupcycle.de/zwift-heimtrainer.html (German)
+- https://getupcycle.de/sportstech.html – Sportstech guide (German)
+- https://getupcycle.de/skandika.html – Skandika guide (German)
+- https://getupcycle.de/kettler.html – Kettler Ergo C12 guide (German)
 - https://getupcycle.de/press.html – press kit
 - https://getupcycle.de/privacy.html – privacy policy
 
-Trademarks: Zwift, MyWhoosh, Rouvy, PitPat, Schwinn, Domyos, Merach and other names are trademarks of their owners. Upcycle is an independent app and not affiliated with them.
+Trademarks: Zwift, MyWhoosh, Rouvy, PitPat, Schwinn, Domyos, Merach, Sportstech, Skandika, Kettler and other names are trademarks of their owners. Upcycle is an independent app and not affiliated with them. 
