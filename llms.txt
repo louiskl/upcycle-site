@@ -4,7 +4,7 @@
 
 App Store names: "Smart Exercise Bike – Upcycle" (English), "Smart Heimtrainer – Upcycle" (German). On the App Store since December 8, 2026: https://apps.apple.com/app/id6839647573 Website: https://getupcycle.de/
 
-Confirmed bikes: PitPat / DeerRun, Schwinn 170 and 270, and any bike that speaks Bluetooth FTMS. About 30 further bike families are built in as beta (Domyos, Yesoul, Merach / FitShow, Echelon, Sole, Skandika, Sportstech, Kettler, Toorx and more).
+Confirmed bikes: PitPat / DeerRun, Schwinn 170 and 270, Skandika Morpheus (from version 1.0.2), Horizon GR7, Hammer Ergo Motion, and any bike that speaks Bluetooth FTMS. About 30 further bike families are built in as beta (Domyos, Yesoul, Merach / FitShow, Echelon, Sole, Skandika, Sportstech, Kettler, Toorx and more).
 
 ## Main pages
 

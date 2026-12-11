@@ -45,9 +45,12 @@ Upcycle makes budget exercise and spin bikes smart. The app reads the bike over 
 Confirmed on real hardware:
 - PitPat / DeerRun spin bikes (watts estimated, cadence, resistance)
 - Schwinn 170 and 270 (cadence, speed, level, distance; confirmed by a tester)
+- Skandika Morpheus (power, cadence, speed; confirmed by a tester, from version 1.0.2)
+- Horizon GR7 (power, cadence, level; confirmed by a tester; the level is set on the bike's lever, Upcycle shows it)
+- Hammer Ergo Motion (iConsole+ console with FTMS; confirmed by a tester)
 - Any bike with Bluetooth FTMS (Fitness Machine Service), the standard on many newer bikes
 
-Built in as beta (protocol included, not yet confirmed on a real bike – testers wanted): Apex, BKOOL, Chrono, CycleOps / Saris, Domyos (older models), Echelon, FitShow (incl. Merach, VirtuFit, Toorx), Flywheel / ICG, Horizon GR7, Inspire, Keep, Kettler Ergo C12, Lifespan, MCF, MePanel, Nautilus, NPE CABLE, Pafers, Skandika, Sole, Sportsplus / Carefitness, Sportstech, Technogym, Toorx / iConsole, Ultrasport X-Bike, Volava, XCX, Yesoul (older models), Bluetooth power meters (CPS) and cadence sensors (CSC).
+Built in as beta (protocol included, not yet confirmed on a real bike – testers wanted): Apex, BKOOL, Chrono, CycleOps / Saris, Domyos (older models), Echelon, FitShow (incl. Merach, VirtuFit, Toorx), Flywheel / ICG, Inspire, Keep, Kettler Ergo C12, Lifespan, MCF, MePanel, Nautilus, NPE CABLE, Pafers, Skandika (other models), Sole, Sportsplus / Carefitness, Sportstech, Technogym, Toorx / iConsole+ (e.g. Taurus, cardiostrong, Finnlo), Ultrasport X-Bike, Volava, XCX, Yesoul (older models), Bluetooth power meters (CPS) and cadence sensors (CSC).
 
 Not supported: bikes without Bluetooth, and bikes that only send data through the manufacturer's cloud.
 
@@ -86,6 +89,9 @@ My bike isn't listed? Use "Report a problem" in the app (Settings → Help). It 
 - https://getupcycle.de/zwift-exercise-bike.html – how to use any Bluetooth exercise bike with Zwift without a smart trainer (English), https://getupcycle.de/zwift-heimtrainer.html (German)
 - https://getupcycle.de/sportstech.html – Sportstech guide (German)
 - https://getupcycle.de/skandika.html – Skandika guide (German)
+- https://getupcycle.de/horizon.html – Horizon GR7 guide (German)
+- https://getupcycle.de/hammer.html – Hammer guide (German)
+- https://getupcycle.de/iconsole.html – iConsole+ consoles: cardiostrong, Taurus, Hammer, Finnlo, Toorx (German)
 - https://getupcycle.de/kettler.html – Kettler Ergo C12 guide (German)
 - https://getupcycle.de/press.html – press kit
 - https://getupcycle.de/privacy.html – privacy policy

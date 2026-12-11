@@ -8,7 +8,7 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://getupcycle.de/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://getupcycle.de/en.html"/>
   </url>
-  <url><loc>https://getupcycle.de/bikes.html</loc><lastmod>2026-12-01</lastmod>
+  <url><loc>https://getupcycle.de/bikes.html</loc><lastmod>2026-12-11</lastmod>
   </url>
   <url><loc>https://getupcycle.de/press.html</loc><lastmod>2026-12-01</lastmod>
   </url>
@@ -76,7 +76,7 @@
   </url>
   <url><loc>https://getupcycle.de/sportstech.html</loc><lastmod>2026-12-03</lastmod>
   </url>
-  <url><loc>https://getupcycle.de/skandika.html</loc><lastmod>2026-12-03</lastmod>
+  <url><loc>https://getupcycle.de/skandika.html</loc><lastmod>2026-12-11</lastmod>
   </url>
   <url><loc>https://getupcycle.de/kettler.html</loc><lastmod>2026-12-03</lastmod>
   </url>
@@ -89,5 +89,11 @@
   <url><loc>https://getupcycle.de/sole.html</loc><lastmod>2026-12-09</lastmod>
   </url>
   <url><loc>https://getupcycle.de/spin-bike-app.html</loc><lastmod>2026-12-09</lastmod>
+  </url>
+  <url><loc>https://getupcycle.de/horizon.html</loc><lastmod>2026-12-11</lastmod>
+  </url>
+  <url><loc>https://getupcycle.de/hammer.html</loc><lastmod>2026-12-11</lastmod>
+  </url>
+  <url><loc>https://getupcycle.de/iconsole.html</loc><lastmod>2026-12-11</lastmod>
   </url>
 </urlset>
