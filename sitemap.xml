@@ -1,14 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url><loc>https://getupcycle.de/</loc><lastmod>2026-12-12</lastmod>
+  <url><loc>https://getupcycle.de/</loc><lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://getupcycle.de/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://getupcycle.de/en.html"/>
   </url>
-  <url><loc>https://getupcycle.de/en.html</loc><lastmod>2026-12-12</lastmod>
+  <url><loc>https://getupcycle.de/en.html</loc><lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="de" href="https://getupcycle.de/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://getupcycle.de/en.html"/>
   </url>
-  <url><loc>https://getupcycle.de/bikes.html</loc><lastmod>2026-12-11</lastmod>
+  <url><loc>https://getupcycle.de/bikes.html</loc><lastmod>2026-12-13</lastmod>
   </url>
   <url><loc>https://getupcycle.de/press.html</loc><lastmod>2026-12-01</lastmod>
   </url>
@@ -94,6 +94,6 @@
   </url>
   <url><loc>https://getupcycle.de/hammer.html</loc><lastmod>2026-12-11</lastmod>
   </url>
-  <url><loc>https://getupcycle.de/iconsole.html</loc><lastmod>2026-12-11</lastmod>
+  <url><loc>https://getupcycle.de/iconsole.html</loc><lastmod>2026-12-13</lastmod>
   </url>
 </urlset>
