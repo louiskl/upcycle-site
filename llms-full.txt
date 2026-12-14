@@ -35,7 +35,7 @@ Upcycle makes budget exercise and spin bikes smart. The app reads the bike over 
 - Heart rate from Apple Watch (the Watch app starts and ends with the ride) or from a Bluetooth chest strap; heart-rate zones.
 - Smart-trainer bridge: the iPhone advertises itself as a standard Bluetooth FTMS smart trainer named "Upcycle Bike", so Zwift, MyWhoosh and Rouvy can use the bike (some apps show the iPhone's name instead).
 - Workouts: guided programs, intervals, random workouts, ERG mode, FTP test, custom workout editor, .zwo file import.
-- History with charts, Apple Health integration (Strava and other apps can pick rides up from Apple Health), TCX/FIT export.
+- History with charts, Apple Health integration (to Strava via a Health-sync app such as HealthFit), TCX/FIT export.
 - Live Activity on the Lock Screen and in the Dynamic Island; home and lock screen widgets (stats, last ride).
 - iPad layout with a large ride screen, landscape and portrait; runs on Apple silicon Macs.
 - Units: metric or imperial (miles, mph), automatic by region.
