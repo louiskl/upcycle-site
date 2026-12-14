@@ -48,6 +48,7 @@ Confirmed on real hardware:
 - Skandika Morpheus (power, cadence, speed; confirmed by a tester, from version 1.0.2)
 - Horizon GR7 (power, cadence, level; confirmed by a tester; the level is set on the bike's lever, Upcycle shows it)
 - Hammer Ergo Motion (iConsole+ console with FTMS; confirmed by a tester)
+- Christopeit ET6 (2207A, exercise bike; confirmed by a tester, version 1.0.3)
 - iConsole+ consoles with their own protocol (watts, cadence, resistance; confirmed by two testers; from version 1.0.3)
 - Any bike with Bluetooth FTMS (Fitness Machine Service), the standard on many newer bikes
 
