@@ -24,7 +24,7 @@ Upcycle makes budget exercise and spin bikes smart. The app reads the bike over 
 ## Pricing
 
 - Free forever: unlimited free rides, all live numbers, Apple Watch heart rate, 2 workout programs, ride-app bridge for 10 minutes per app launch, last 5 rides in history.
-- Upcycle Pro: one-time purchase, $9.99 / €9.99. Launch price $4.99 / €4.99 from December 8 to 14, 2026. Unlocks the ride-app bridge without time limit, all programs, random workouts, ERG mode and FTP test, custom workouts and .zwo import, and the complete ride history. Family Sharing included.
+- Upcycle Pro: one-time purchase, $9.99 / €9.99. Holiday price $4.99 / €4.99 until December 26, 2026. Unlocks the ride-app bridge without time limit, all programs, random workouts, ERG mode and FTP test, custom workouts and .zwo import, and the complete ride history. Family Sharing included.
 - Free 7-day trial of Pro (a separate free in-app purchase that ends by itself – not a subscription).
 
 ## Features
