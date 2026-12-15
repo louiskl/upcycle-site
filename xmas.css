@@ -1,0 +1,22 @@
+/* Christmas look (15.–26.12.2026). Remove the @import line in style.css and home.css to switch it off. */
+body::after { /* gentle snowfall, decoration only */
+  content: ""; position: fixed; inset: 0; z-index: 50; pointer-events: none;
+  background-image:
+    radial-gradient(3px 3px at 20px 30px, rgba(255,255,255,1), transparent 60%),
+    radial-gradient(4px 4px at 90px 140px, rgba(255,255,255,.9), transparent 60%),
+    radial-gradient(3px 3px at 160px 60px, rgba(255,255,255,.95), transparent 60%),
+    radial-gradient(2px 2px at 230px 200px, rgba(255,255,255,1), transparent 60%),
+    radial-gradient(3.5px 3.5px at 300px 110px, rgba(255,255,255,.85), transparent 60%),
+    radial-gradient(3px 3px at 60px 250px, rgba(255,255,255,.9), transparent 60%),
+    radial-gradient(4px 4px at 200px 290px, rgba(220,255,170,.5), transparent 60%);
+  background-size: 320px 320px;
+  animation: upcycle-snow 14s linear infinite;
+  opacity: .8;
+}
+@keyframes upcycle-snow { from { background-position: 0 0; } to { background-position: 40px 320px; } }
+@media (prefers-reduced-motion: reduce) { body::after { animation: none; opacity: .35; } }
+/* Holiday price bar above the header (index.html, en.html) */
+.xmas-bar { display: block; text-align: center; padding: 9px 16px; font-size: 14px; text-decoration: none;
+  color: #fff; background: linear-gradient(90deg, #8c1d2b, #c0392b 50%, #8c1d2b); position: relative; z-index: 60; }
+.xmas-bar b { color: #ffe08a; }
+.xmas-bar:hover { filter: brightness(1.1); }

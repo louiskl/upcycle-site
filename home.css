@@ -1,3 +1,4 @@
+@import url("xmas.css");
 /* Upcycle landing page – only index.html uses this file. Subpages keep style.css. */
 :root {
   color-scheme: dark;
