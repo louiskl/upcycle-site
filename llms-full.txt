@@ -72,6 +72,8 @@ Does my bike measure watts? Most exercise bikes don't. Upcycle then estimates wa
 Do I need an account? No. There is no sign-up and no server.
 Does it work without Apple Watch? Yes. A Bluetooth chest strap works too, or ride without heart rate.
 Is there Android? Not at the moment – Upcycle is for Apple devices.
+My bike has no Bluetooth (or only old classic Bluetooth)? Add a Bluetooth cadence sensor (about $25) to the crank: Upcycle reads it directly and estimates watts from cadence and the level you set (beta).
+Can I send power to a Garmin watch? Yes: turn on Garmin mode under "Bike app" and add "Upcycle Bike" as a power sensor on the watch. If the watch doesn't find it, delete old sensors on the watch that came from the same iPhone.
 My bike isn't listed? Use "Report a problem" in the app (Settings → Help). It sends the bike's Bluetooth data (no health data) so support can be added.
 
 ## Pages
@@ -79,6 +81,7 @@ My bike isn't listed? Use "Report a problem" in the app (Settings → Help). It 
 - https://getupcycle.de/ – home (German)
 - https://getupcycle.de/en.html – home (English)
 - https://getupcycle.de/bikes.html – bike compatibility list
+- https://getupcycle.de/old-exercise-bike-smart.html – old exercise bike without Bluetooth + cadence sensor (English), https://getupcycle.de/heimtrainer-ohne-bluetooth.html (German)
 - https://getupcycle.de/pitpat-en.html – PitPat guide (English), https://getupcycle.de/pitpat.html (German)
 - https://getupcycle.de/schwinn.html – Schwinn 170/270 guide (English), https://getupcycle.de/schwinn-de.html (German)
 - https://getupcycle.de/merach-en.html – Merach / FitShow guide (English), https://getupcycle.de/merach.html (German)
