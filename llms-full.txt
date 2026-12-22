@@ -4,7 +4,7 @@
 
 Website: https://getupcycle.de/ (German) · https://getupcycle.de/en.html (English)
 Contact: info@klinkewebdesign.com
-Last updated: 2026-12-01
+Last updated: 2026-12-22
 
 ## Short description
 
@@ -14,7 +14,7 @@ Upcycle makes budget exercise and spin bikes smart. The app reads the bike over 
 
 - App Store name: "Smart Exercise Bike – Upcycle" (English), "Smart Heimtrainer – Upcycle" (German)
 - Category: Health & Fitness
-- Platforms: iPhone and iPad (iOS / iPadOS 18 or later), Mac with Apple silicon, Apple Watch (watchOS 11 or later)
+- Platforms: iPhone and iPad (iOS / iPadOS 17 or later), Mac with Apple silicon, Apple Watch (watchOS 10 or later)
 - Languages: English, German, French, Spanish, Italian, Dutch, Polish
 - Release: December 8, 2026 – App Store: https://apps.apple.com/app/id6839647573
 - Developer: Louis Klinke, indie developer from Germany
@@ -23,7 +23,7 @@ Upcycle makes budget exercise and spin bikes smart. The app reads the bike over 
 
 ## Pricing
 
-- Free forever: unlimited free rides, all live numbers, Apple Watch heart rate, 2 workout programs, ride-app bridge for 10 minutes per app launch, last 5 rides in history.
+- Free forever: unlimited free rides, all live numbers, Apple Watch heart rate, 2 workout programs, ride-app bridge for 10 minutes per day, last 5 rides in history.
 - Upcycle Pro: one-time purchase, $9.99 / €9.99. Holiday price $4.99 / €4.99 until December 26, 2026. Unlocks the ride-app bridge without time limit, all programs, random workouts, ERG mode and FTP test, custom workouts and .zwo import, and the complete ride history. Family Sharing included.
 - Free 7-day trial of Pro (a separate free in-app purchase that ends by itself – not a subscription).
 
